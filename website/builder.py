@@ -55,7 +55,6 @@ def _people(ratings: pd.DataFrame, history: pd.DataFrame, credits: dict, cache: 
     position = 0
     previous_rating = None
     for index, row in enumerate(ratings.to_dict("records"), start=1):
-        # Equal ratings share a position.
         if row["Rating"] != previous_rating:
             position, previous_rating = index, row["Rating"]
         cf = profile(cache, row["Handle"])

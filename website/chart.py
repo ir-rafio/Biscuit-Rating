@@ -46,7 +46,6 @@ def rating_chart(points: list[dict]) -> str:
             last_label = y(bottom)
     parts.append(f'<rect class="frame" x="{LEFT}" y="{TOP}" width="{plot_w}" height="{plot_h}"/>')
 
-    # Year labels along the bottom.
     first, last = points[0]["date"], points[-1]["date"]
     for year in range(first.year + 1, last.year + 1):
         offset = (date(year, 1, 1) - first).days

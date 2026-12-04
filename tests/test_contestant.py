@@ -120,7 +120,7 @@ def test_website_builds_every_page_and_escapes_text():
         assert "&lt;script&gt;" in page and "<script>x" not in page
         assert "Codeforces max rating: <strong class=\"cf-blue\">1900</strong> <span class=muted>(Expert)</span>" in page and "Pupil" not in page
         assert '<span class="team-members" hidden><strong>Team A</strong>' in page and ">Alice</span>" in page
-        assert '<a class="member" href="../u/alice.html">' in page  # members link to their profiles
+        assert '<a class="member" href="../u/alice.html">' in page
         assert "×3" not in page and "unranked" in page
         # Rating and change are separate columns; the best rating (2200, at ICPC 2025) is highlighted.
         assert '<th class="num">Change</th>' in page and 'class="num nowrap best"><strong class="tier-5">2200</strong>' in page
