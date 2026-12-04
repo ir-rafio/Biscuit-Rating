@@ -16,14 +16,15 @@ Run everything from the repository root inside the project environment
 The distributor reads `slot_distributor/input/` (git-ignored, so real
 registration data is never committed):
 
-- `registered.csv` with exactly the header `Institution,Max Slots`. One row per
-  institution; `Max Slots` is the positive whole number of teams it registered.
-  If the organizers want a cap per institution, apply it to this column.
+- `registered.csv` with exactly the header `Institution,Total Teams`. One row per
+  institution; `Total Teams` is the positive whole number of teams it registered.
   The distributor never gives an institution more slots than this, including
-  waiting-list entries. Quote names that contain commas.
+  waiting-list entries; a cap for every institution goes in `max_slots`. Quote names that contain commas.
 - `options.json`: copy `slot_distributor/input/example/options.json` and set
   the values for this contest:
   - `total_slots`: slots available
+  - `max_slots`: most slots any one institution can get, waiting list
+    included, on top of its `Total Teams` (omit for no cap)
   - `waiting_list_size`: length of the waiting list
   - `min_unique`: minimum distinct institutions guaranteed a slot
   - `absence_bonus` (default 200) and `max_missed_contests` (default 5): an
@@ -74,7 +75,7 @@ Apply only what the user confirms. If the institution database changed, run
 `biscuit update` before rerunning the distributor, since ratings depend on it.
 
 The distributor also stops if two rows resolve to the same institution or a
-`Max Slots` value is not a positive integer. Show the rows to the user and ask
+`Total Teams` value is not a positive integer. Show the rows to the user and ask
 how to merge or fix them.
 
 Repeat until it prints `Generated slot distribution sheet at ...`.

@@ -100,7 +100,7 @@ runs `biscuit update`.
 ### Distribute slots
 
 1. Create `slot_distributor/input/registered.csv` with the columns
-   `Institution,Max Slots`.
+   `Institution,Total Teams`.
 2. Create `slot_distributor/input/options.json`.
 
 Copy both formats from `slot_distributor/input/example/`. The input folder is
@@ -308,7 +308,7 @@ If it lists stale steps, run `biscuit update` first.
 number of teams it registered:
 
 ```csv
-Institution,Max Slots
+Institution,Total Teams
 UNIVERSITY OF DHAKA,5
 ISLAMIC UNIVERSITY OF TECHNOLOGY,4
 "BEGUM ROKEYA UNIVERSITY, RANGPUR",2
@@ -317,9 +317,8 @@ ISLAMIC UNIVERSITY OF TECHNOLOGY,4
 - **Names:** they don't have to match the database exactly. Known alternate
   spellings are recognized, and anything else is caught in step 4.
 - **Commas:** put quotes around names that contain a comma.
-- **Max Slots:** an institution never gets more slots than this, including its
-  places on the waiting list. To cap every institution, for example at 3, write
-  at most 3 here.
+- **Total Teams:** an institution never gets more slots than this, including its
+  places on the waiting list. To cap every institution, set `max_slots` in step 3.
 
 Registrations from a Google Form or a spreadsheet can be exported as CSV with
 these two columns.
@@ -335,6 +334,7 @@ cp slot_distributor/input/example/options.json slot_distributor/input/
   "distributor": "PRIORITY",
   "parameters": {
     "total_slots": 100,
+    "max_slots": 5,
     "waiting_list_size": 20,
     "min_unique": 30,
     "absence_bonus": 200,
@@ -346,6 +346,7 @@ cp slot_distributor/input/example/options.json slot_distributor/input/
 | Option | Meaning |
 | --- | --- |
 | `total_slots` | How many teams the contest can host. |
+| `max_slots` | The most slots any one institution can get, waiting list included, on top of its `Total Teams`. Leave it out for no cap. |
 | `waiting_list_size` | How many backup entries to list. |
 | `min_unique` | At least this many different institutions are guaranteed one slot. |
 | `absence_bonus`, `max_missed_contests` | An institution that missed the last *x* contests gets +200 × *x* (at most +1000) on its first slot. Leave these as they are unless the policy changes. |
@@ -373,7 +374,7 @@ If names were added to the database, it updates the ratings before
 distributing.
 
 It also stops if two rows turn out to be the same institution (for example
-"BUET" and its full name), or if a `Max Slots` value isn't a positive whole
+"BUET" and its full name), or if a `Total Teams` value isn't a positive whole
 number. Fix the CSV and run it again.
 
 **5. Read the result.** Everything is in `slot_distributor/output/`.

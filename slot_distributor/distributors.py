@@ -23,12 +23,14 @@ class PrioritySlotDistributor(SlotDistributor):
         total_slots: int,
         waiting_list_size: int,
         min_unique: int,
+        max_slots: int | None = None,
         absence_bonus: float = 200,
         max_missed_contests: int = 5,
     ):
         self.total_slots = total_slots
         self.waiting_list_size = waiting_list_size
         self.min_unique = min_unique
+        self.max_slots = max_slots
         self.absence_bonus = absence_bonus
         self.max_missed_contests = max_missed_contests
 
@@ -44,7 +46,11 @@ class PrioritySlotDistributor(SlotDistributor):
         # first slot is what lifts it, so it needs no special handling.
         rating_of = {name: 0 if pd.isna(rating) else float(rating) for name, rating in original.items()}
         # Nobody gets more slots than it registered for, waiting list included.
-        limit = dict(zip(names, institutions["Registered Slots"].astype(int)))
+        # `max_slots` caps every institution on top of that.
+        limit = {
+            name: int(registered) if self.max_slots is None else min(int(registered), self.max_slots)
+            for name, registered in zip(names, institutions["Registered Slots"])
+        }
         allocated = {name: 0 for name in names}
 
         def priority(name: str) -> float:

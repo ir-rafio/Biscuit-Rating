@@ -9,7 +9,7 @@ from institution_finder import InstitutionFinder
 from .distributors import create
 from .exporter import generate_excel
 
-REGISTRATION_COLUMNS = ["Institution", "Max Slots"]
+REGISTRATION_COLUMNS = ["Institution", "Total Teams"]
 
 
 def load_registrations(registered_path: Path) -> pd.DataFrame:
@@ -21,11 +21,11 @@ def load_registrations(registered_path: Path) -> pd.DataFrame:
     registrations = registrations[registrations["Institution"] != ""].reset_index(drop=True)
     if registrations.empty:
         raise ValueError(f"{registered_path.name} does not contain any institutions.")
-    max_slots = pd.to_numeric(registrations["Max Slots"], errors="coerce")
-    invalid = registrations.loc[max_slots.isna() | (max_slots < 1) | (max_slots % 1 != 0), "Institution"]
+    total_teams = pd.to_numeric(registrations["Total Teams"], errors="coerce")
+    invalid = registrations.loc[total_teams.isna() | (total_teams < 1) | (total_teams % 1 != 0), "Institution"]
     if not invalid.empty:
-        raise ValueError(f"Max Slots must be a positive integer for: {', '.join(invalid)}.")
-    registrations["Max Slots"] = max_slots.astype(int)
+        raise ValueError(f"Total Teams must be a positive integer for: {', '.join(invalid)}.")
+    registrations["Total Teams"] = total_teams.astype(int)
     return registrations
 
 
@@ -101,7 +101,7 @@ def run(
     considered = pd.DataFrame({
         "Institution": registrations["Institution"],
         "Rating": [rating_of.get(name, float("nan")) for name in registrations["Institution"]],
-        "Registered Slots": registrations["Max Slots"],
+        "Registered Slots": registrations["Total Teams"],
         "Missed Contests": [streaks.get(name, contest_count) for name in registrations["Institution"]],
     }).sort_values(["Rating", "Institution"], ascending=[False, True], na_position="last", ignore_index=True)
 

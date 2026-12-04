@@ -38,7 +38,7 @@ def test_slot_distributor_generates_workbook():
         workbook = run(inputs, RATINGS, output)
         slots = pd.read_csv(output / "slots.csv")
         assert slots.columns.tolist() == ["Institution", "Rating", "Slots"]
-        registered = pd.read_csv(inputs / "registered.csv").set_index("Institution")["Max Slots"]
+        registered = pd.read_csv(inputs / "registered.csv").set_index("Institution")["Total Teams"]
         assert (slots.set_index("Institution")["Slots"] <= registered.reindex(slots["Institution"]).values).all()
         assert (output / "waiting_list.csv").exists()
         with zipfile.ZipFile(workbook) as archive:
@@ -127,6 +127,14 @@ def test_registered_slots_cap_slots_and_waiting_list():
     assert waiting["Potential Slot Number"].tolist() == [3, 4, 5]
 
 
+def test_max_slots_caps_every_institution_on_top_of_total_teams():
+    ratings = frame([("A", 4000, 5, 0), ("B", 1000, 1, 0)])
+    distributor = PrioritySlotDistributor(total_slots=4, waiting_list_size=5, min_unique=2, max_slots=2)
+    slots, waiting = distributor.distribute(ratings)
+    assert dict(zip(slots["Institution"], slots["Slots"])) == {"A": 2, "B": 1}
+    assert waiting.empty
+
+
 def test_slot_sheet_sorts_by_total_and_starts_without_reserved_slots():
     slots = pd.DataFrame({
         "Institution": ["LOW", "HIGH", "NEW"],
@@ -184,7 +192,7 @@ def test_institution_alias_resolves_before_missing_report():
         output = root / "distribution-output"
         create_real_inputs(inputs)
         (inputs / "registered.csv").write_text(
-            "Institution,Max Slots\nBANGLADESH UNIVERSITY OF ENGINEERING & TECHNOLOGY,2\n"
+            "Institution,Total Teams\nBANGLADESH UNIVERSITY OF ENGINEERING & TECHNOLOGY,2\n"
         )
         workbook = run(inputs, RATINGS, output)
         assert workbook.exists()
@@ -217,7 +225,7 @@ def test_empty_registered_list_is_rejected():
         root = Path(directory)
         inputs = root / "distribution-input"
         create_real_inputs(inputs)
-        (inputs / "registered.csv").write_text("Institution,Max Slots\n")
+        (inputs / "registered.csv").write_text("Institution,Total Teams\n")
         with pytest.raises(ValueError, match="does not contain any institutions"):
             run(inputs, root / "ratings", root / "output")
         assert not (root / "output").exists()
@@ -229,13 +237,13 @@ def test_duplicate_and_invalid_registrations_are_rejected():
         inputs = root / "distribution-input"
         create_real_inputs(inputs)
         (inputs / "registered.csv").write_text(
-            "Institution,Max Slots\n"
+            "Institution,Total Teams\n"
             "BANGLADESH UNIVERSITY OF ENGINEERING AND TECHNOLOGY,2\n"
             "BANGLADESH UNIVERSITY OF ENGINEERING & TECHNOLOGY,1\n"
         )
         with pytest.raises(ValueError, match="registered more than once"):
             run(inputs, RATINGS, root / "output")
-        (inputs / "registered.csv").write_text("Institution,Max Slots\nUNIVERSITY OF DHAKA,0\n")
+        (inputs / "registered.csv").write_text("Institution,Total Teams\nUNIVERSITY OF DHAKA,0\n")
         with pytest.raises(ValueError, match="positive integer"):
             run(inputs, RATINGS, root / "output")
 
@@ -243,9 +251,9 @@ def test_duplicate_and_invalid_registrations_are_rejected():
 def test_registration_helpers_find_and_rename_unknown_names():
     with tempfile.TemporaryDirectory() as directory:
         registered = Path(directory) / "registered.csv"
-        registered.write_text('Institution,Max Slots\nUNIVERSITY OF DHAKAA,2\n"BRAC UNIVERSITY",1\n')
+        registered.write_text('Institution,Total Teams\nUNIVERSITY OF DHAKAA,2\n"BRAC UNIVERSITY",1\n')
         database = ROOT / "institution_finder/data/institutions.json"
         assert unresolved_registrations(registered, database) == ["UNIVERSITY OF DHAKAA"]
         rename_registrations(registered, {"UNIVERSITY OF DHAKAA": "UNIVERSITY OF DHAKA"})
         assert unresolved_registrations(registered, database) == []
-        assert pd.read_csv(registered)["Max Slots"].tolist() == [2, 1]
+        assert pd.read_csv(registered)["Total Teams"].tolist() == [2, 1]

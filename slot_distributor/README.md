@@ -14,11 +14,11 @@ input/registered.csv + input/options.json
 `input/` is git-ignored, so registrations are never committed. Copy the format
 from `input/example/`, which the distributor refuses to run on.
 
-`registered.csv` lists each institution and the most slots it registered for.
+`registered.csv` lists each institution and the number of teams it registered.
 Quote names that contain commas.
 
 ```csv
-Institution,Max Slots
+Institution,Total Teams
 UNIVERSITY OF DHAKA,5
 "BEGUM ROKEYA UNIVERSITY, RANGPUR",2
 ```
@@ -28,7 +28,7 @@ UNIVERSITY OF DHAKA,5
 Names are resolved through the institution finder, so alternate names work.
 The distributor stops and writes `output/missing.csv` (each unknown name with
 its best match) if a name is unknown. It also stops if two rows resolve to the
-same institution, or a `Max Slots` value is not a positive whole number.
+same institution, or a `Total Teams` value is not a positive whole number.
 
 ## Files
 
@@ -53,7 +53,7 @@ later slots depend only on its rating. A never-rated institution has rating
 `0` and has missed every contest, so it needs no special handling.
 
 Ties go to the institution holding fewer slots. No institution gets more than
-its `Max Slots`, including waiting-list entries.
+`min(Total Teams, max_slots)` slots, including waiting-list entries.
 
 1. The `min_unique` institutions with the highest first-slot priority are each
    guaranteed a slot.
@@ -61,8 +61,8 @@ its `Max Slots`, including waiting-list entries.
 3. The waiting list continues the same sequence, but institutions with no slot
    come first. If organizers add `k` slots, the first `k` entries get them.
 
-Parameters: `total_slots`, `waiting_list_size`, `min_unique`,
-`absence_bonus` (default `200`), and `max_missed_contests` (default `5`).
+Parameters: `total_slots`, `max_slots` (optional cap per institution; no cap
+when omitted), `waiting_list_size`, `min_unique`, `absence_bonus` (default `200`), and `max_missed_contests` (default `5`).
 
 In the workbook, organizers can add Reserved Slots by hand, with a reason.
 Total Slots updates automatically.

@@ -2,6 +2,7 @@
   "distributor": "PRIORITY",
   "parameters": {
     "total_slots": 100,
+    "max_slots": 5,
     "waiting_list_size": 20,
     "min_unique": 30,
     "absence_bonus": 200,
