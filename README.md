@@ -73,7 +73,7 @@ biscuit check-institutions --contest "IUT 2026"
 ```
 
 - **`--html`:** pass every page of a multi-page standings, in order.
-- **`--parser`:** `TOPH` or `BAPS`.
+- **`--parser`:** `TOPH`, `BAPS`, or `PROGSITY`.
 - **`--credit`:** weights the contest in the ratings. The default is `1`, and
   ICPC regionals use `3`, so they count three times as much.
 - **`--standings`:** the public standings page, linked from the "Get listed"
@@ -82,6 +82,10 @@ biscuit check-institutions --contest "IUT 2026"
 `check-institutions` lists institution names in the standings that the
 database does not know. Teams with such names are left out of the ratings.
 Fix them with the commands below, then run `biscuit update` again.
+
+Once every name resolves, run `biscuit complete-members` and `biscuit update`
+so the new teams get rows in `members/data/members.csv`, ready for handles
+from the "Get listed" form.
 
 ### Manage institutions
 

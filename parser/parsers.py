@@ -18,13 +18,25 @@ class Parser(ABC):
         warnings: list[str] = []
         problems = 0
         for filepath in filepaths:
-            for row_number, cells in _standings_rows(filepath):
+            with filepath.open(encoding="utf-8") as file:
+                soup = BeautifulSoup(file.read(), "html.parser")
+            for row_number, cells in self.rows(soup, filepath):
                 problems = max(problems, len(cells) - 3)
                 try:
                     teams.append(self.parse_row(cells))
                 except Exception as error:
                     warnings.append(f"{filepath.name}: row {row_number}: {type(error).__name__}: {error}")
         return teams, warnings, problems
+
+    def rows(self, soup: BeautifulSoup, filepath: Path):
+        """(row number, cells) of each standings row with at least rank, team, and result."""
+        table = soup.find("table")
+        if table is None:
+            raise ValueError(f"No standings table found in {filepath}")
+        for row_number, row in enumerate(table.find_all("tr")[1:], start=2):
+            cells = row.find_all("td")
+            if len(cells) >= 3:
+                yield row_number, cells
 
     @abstractmethod
     def parse_row(self, cells: list[Tag]) -> Team:
@@ -90,8 +102,37 @@ class TophParser(Parser):
         )
 
 
+class ProgsityParser(Parser):
+    """Progsity standings: a grid of role="row" elements, one role="cell" per
+    rank, team, result, and problem. CSS module class names carry a hash
+    suffix, so they are matched by prefix."""
+
+    def rows(self, soup: BeautifulSoup, filepath: Path):
+        rows = soup.find_all(attrs={"role": "row"})
+        if not rows:
+            raise ValueError(f"No standings rows found in {filepath}")
+        for row_number, row in enumerate(rows[1:], start=2):
+            cells = row.find_all(attrs={"role": "cell"})
+            if len(cells) >= 3:
+                yield row_number, cells
+
+    def parse_row(self, cells: list[Tag]) -> Team:
+        team_cell, result_cell = cells[1], cells[2]
+        institution = team_cell.select_one("p > span.truncate")
+        penalty_text = _by_class(result_cell, "span", "standings-looks_pn__").get_text(strip=True)
+        return Team(
+            rank=_optional_rank(cells[0].get_text(strip=True)),
+            name=_by_class(team_cell, "div", "standings-looks_nm__").get_text(strip=True),
+            institution=(institution.get_text(strip=True) if institution else "").upper(),
+            solved=int(_by_class(result_cell, "b", "standings-looks_sv__").get_text(strip=True)),
+            penalty=int(penalty_text) if penalty_text.isdigit() else 0,
+            first_solve_count=sum(1 for cell in cells[3:] if cell.find(attrs={"data-state": "first"})),
+        )
+
+
 PARSERS: dict[str, Parser] = {
     "BAPS": BapsParser(),
+    "PROGSITY": ProgsityParser(),
     "TOPH": TophParser(),
 }
 
@@ -103,16 +144,11 @@ def get_parser(name: str) -> Parser:
         raise ValueError(f"Unknown parser: {name}") from error
 
 
-def _standings_rows(filepath: Path):
-    with filepath.open(encoding="utf-8") as file:
-        soup = BeautifulSoup(file.read(), "html.parser")
-    table = soup.find("table")
-    if table is None:
-        raise ValueError(f"No standings table found in {filepath}")
-    for row_number, row in enumerate(table.find_all("tr")[1:], start=2):
-        cells = row.find_all("td")
-        if len(cells) >= 3:
-            yield row_number, cells
+def _by_class(element: Tag, name: str, prefix: str) -> Tag:
+    found = element.find(name, class_=lambda classes: classes and classes.startswith(prefix))
+    if found is None:
+        raise ValueError(f"No <{name}> with class {prefix}*")
+    return found
 
 
 def _optional_rank(value: str) -> int | None:

@@ -10,7 +10,7 @@ input/contests.json + input/options.json + input/contest_files/*.html
 
 ## Files
 
-- `parsers.py`: the `Parser` interface, the `BAPS` and `TOPH` parsers, and the
+- `parsers.py`: the `Parser` interface, the `BAPS`, `PROGSITY`, and `TOPH` parsers, and the
   parser registry
 - `service.py`: `run()` parses the contests whose sources changed
 - `input/contests.json`: each contest's name, date, standings files, and parser
@@ -22,11 +22,13 @@ input/contests.json + input/options.json + input/contest_files/*.html
 ## Parsers
 
 - `BAPS`: BAPS standings (pages link to `bapsoj.org`)
+- `PROGSITY`: Progsity standings (a `role="row"` grid, not a `<table>`;
+  save the page after the standings load)
 - `TOPH`: Toph standings, detecting the older and current layouts per row
 
 Every parseable row is kept. Unofficial ranks such as `*` are stored as `null`.
 A contest is reparsed only when its files, parser, parser `version`, or date
 change. Bump a parser's `version` after changing its output.
 
-To add a parser, subclass `Parser`, implement `parse_row()`, and register it
-in `PARSERS`.
+To add a parser, subclass `Parser`, implement `parse_row()`, override `rows()`
+if the standings are not a `<table>`, and register it in `PARSERS`.

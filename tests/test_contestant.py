@@ -236,8 +236,10 @@ def test_form_data_lists_each_institutions_teams_newest_contest_first():
 
     data = form_data(ROOT / "members/data/members.csv", ROOT / "parser/input/contests.json")
     names = [contest["name"] for contest in data["contests"]]
-    assert names[0] == "IUT 2026" and names[-1] == "CUET 2024"
-    iut = {team["name"]: team["members"] for team in data["contests"][0]["teams"]["ISLAMIC UNIVERSITY OF TECHNOLOGY"]}
+    dates = [contest["date"] for contest in data["contests"]]
+    assert dates == sorted(dates, reverse=True) and names[-1] == "CUET 2024"
+    iut_2026 = data["contests"][names.index("IUT 2026")]
+    iut = {team["name"]: team["members"] for team in iut_2026["teams"]["ISLAMIC UNIVERSITY OF TECHNOLOGY"]}
     assert iut["IUT_HomeComing"] == ["flying_saucer", "greenbinjack", "sssatty"]
     assert all(contest["standings"].startswith("https://") for contest in data["contests"])
 

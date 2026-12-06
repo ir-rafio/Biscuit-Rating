@@ -139,6 +139,13 @@
       "parser": "TOPH",
       "date": "2026-07-25",
       "standings": "https://toph.co/c/iut-inter-university-2026/standings"
+    },
+    {
+      "name": "MU 2026",
+      "filenames": ["MU26 - Page 1.html", "MU26 - Page 2.html"],
+      "parser": "PROGSITY",
+      "date": "2026-12-05",
+      "standings": "https://www.progsity.io/en/contests/mu-cse-fest-2026-iupc?tab=standings"
     }
   ]
 }

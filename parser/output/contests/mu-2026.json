@@ -1,0 +1,849 @@
+{
+    "name": "MU 2026",
+    "date": "2026-12-05",
+    "parser": "PROGSITY",
+    "teams": [
+        {
+            "rank": 1,
+            "name": "BUET_Silver_hawks",
+            "institution": "BANGLADESH UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 6,
+            "penalty": 966,
+            "first_solve_count": 2
+        },
+        {
+            "rank": 2,
+            "name": "IUT_MysticForce",
+            "institution": "ISLAMIC UNIVERSITY OF TECHNOLOGY",
+            "solved": 5,
+            "penalty": 696,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 3,
+            "name": "BUET_Supernova",
+            "institution": "BANGLADESH UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 4,
+            "penalty": 361,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 4,
+            "name": "Post-Contest Clarity",
+            "institution": "RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY",
+            "solved": 4,
+            "penalty": 450,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 5,
+            "name": "DU_Artemis",
+            "institution": "UNIVERSITY OF DHAKA",
+            "solved": 4,
+            "penalty": 482,
+            "first_solve_count": 1
+        },
+        {
+            "rank": 6,
+            "name": "KUET_Potol",
+            "institution": "KHULNA UNIVERSITY OF ENGINEERING & TECHNOLOGY",
+            "solved": 4,
+            "penalty": 539,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 7,
+            "name": "BUET_GreyMatter",
+            "institution": "BANGLADESH UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 4,
+            "penalty": 643,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 8,
+            "name": "RU_Black_Bulls",
+            "institution": "UNIVERSITY OF RAJSHAHI",
+            "solved": 4,
+            "penalty": 794,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 9,
+            "name": "NSU_allgood",
+            "institution": "NORTH SOUTH UNIVERSITY",
+            "solved": 4,
+            "penalty": 847,
+            "first_solve_count": 1
+        },
+        {
+            "rank": 10,
+            "name": "CoU_NotDoneYet",
+            "institution": "COMILLA UNIVERSITY",
+            "solved": 3,
+            "penalty": 167,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 11,
+            "name": "En Passant",
+            "institution": "SHAHJALAL UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 3,
+            "penalty": 178,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 12,
+            "name": "GreenForces",
+            "institution": "GREEN UNIVERSITY OF BANGLADESH",
+            "solved": 3,
+            "penalty": 243,
+            "first_solve_count": 2
+        },
+        {
+            "rank": 13,
+            "name": "Jyotichashi",
+            "institution": "RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY",
+            "solved": 3,
+            "penalty": 253,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 14,
+            "name": "DU_Rumbling_Crumbling",
+            "institution": "UNIVERSITY OF DHAKA",
+            "solved": 3,
+            "penalty": 262,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 15,
+            "name": "JUST_ORIONS",
+            "institution": "JASHORE UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 3,
+            "penalty": 274,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 16,
+            "name": "java_droppers",
+            "institution": "SHAHJALAL UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 3,
+            "penalty": 291,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 17,
+            "name": "SEC_En_Passant",
+            "institution": "SYLHET ENGINEERING COLLEGE",
+            "solved": 3,
+            "penalty": 331,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 18,
+            "name": "DU_Axolotl",
+            "institution": "UNIVERSITY OF DHAKA",
+            "solved": 3,
+            "penalty": 356,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 19,
+            "name": "AIUB_Catalyst",
+            "institution": "AMERICAN INTERNATIONAL UNIVERSITY - BANGLADESH",
+            "solved": 3,
+            "penalty": 373,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 20,
+            "name": "AUST_Simplexity",
+            "institution": "AHSANULLAH UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 3,
+            "penalty": 400,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 21,
+            "name": "BUET_HellBent2",
+            "institution": "BANGLADESH UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 3,
+            "penalty": 417,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 22,
+            "name": "IUT_HammerTime",
+            "institution": "ISLAMIC UNIVERSITY OF TECHNOLOGY",
+            "solved": 3,
+            "penalty": 452,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 23,
+            "name": "Whyyy",
+            "institution": "RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY",
+            "solved": 3,
+            "penalty": 477,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 24,
+            "name": "code don't f4il me now...",
+            "institution": "SHAHJALAL UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 3,
+            "penalty": 498,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 25,
+            "name": "Bankai",
+            "institution": "CHITTAGONG UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 3,
+            "penalty": 502,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 26,
+            "name": "IUT_ DinoThunder",
+            "institution": "ISLAMIC UNIVERSITY OF TECHNOLOGY",
+            "solved": 3,
+            "penalty": 518,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 27,
+            "name": "IU_Last_7_Minutes",
+            "institution": "ISLAMIC UNIVERSITY, BANGLADESH",
+            "solved": 2,
+            "penalty": 99,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 28,
+            "name": "MIST_Jackdaw",
+            "institution": "MILITARY INSTITUTE OF SCIENCE AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 111,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 29,
+            "name": "SEC_Algoholic",
+            "institution": "SYLHET ENGINEERING COLLEGE",
+            "solved": 2,
+            "penalty": 117,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 30,
+            "name": "KUET_Dragonite",
+            "institution": "KHULNA UNIVERSITY OF ENGINEERING & TECHNOLOGY",
+            "solved": 2,
+            "penalty": 133,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 31,
+            "name": "MU_Phronesis",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 2,
+            "penalty": 136,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 32,
+            "name": "Eliminated",
+            "institution": "RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY",
+            "solved": 2,
+            "penalty": 151,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 33,
+            "name": "BUBT_lastBite",
+            "institution": "BANGLADESH UNIVERSITY OF BUSINESS AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 164,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 34,
+            "name": "ChoruiPakhi",
+            "institution": "SHAHJALAL UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 166,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 35,
+            "name": "GhashFul",
+            "institution": "SHAHJALAL UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 169,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 36,
+            "name": "AUST_Tubelight",
+            "institution": "AHSANULLAH UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 198,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 37,
+            "name": "PUC_2XOR1",
+            "institution": "PREMIER UNIVERSITY CHITTAGONG",
+            "solved": 2,
+            "penalty": 200,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 38,
+            "name": "MIST_Autobots",
+            "institution": "MILITARY INSTITUTE OF SCIENCE AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 202,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 39,
+            "name": "UAP_Coroutine",
+            "institution": "UNIVERSITY OF ASIA PACIFIC",
+            "solved": 2,
+            "penalty": 216,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 40,
+            "name": "AIUB_Elegance",
+            "institution": "AMERICAN INTERNATIONAL UNIVERSITY - BANGLADESH",
+            "solved": 2,
+            "penalty": 217,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 41,
+            "name": "DIU_GacheKathalGofeTel",
+            "institution": "DAFFODIL INTERNATIONAL UNIVERSITY",
+            "solved": 2,
+            "penalty": 233,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 42,
+            "name": "NSU_Cheesecake",
+            "institution": "NORTH SOUTH UNIVERSITY",
+            "solved": 2,
+            "penalty": 236,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 43,
+            "name": "SEC_Uranium-235",
+            "institution": "SYLHET ENGINEERING COLLEGE",
+            "solved": 2,
+            "penalty": 237,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 44,
+            "name": "EWU_AIRStrike",
+            "institution": "EAST WEST UNIVERSITY",
+            "solved": 2,
+            "penalty": 238,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 45,
+            "name": "CUET_Axios",
+            "institution": "CHITTAGONG UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 258,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 46,
+            "name": "sorry_IIUC",
+            "institution": "INTERNATIONAL ISLAMIC UNIVERSITY CHITTAGONG",
+            "solved": 2,
+            "penalty": 281,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 47,
+            "name": "Biscuit_rating",
+            "institution": "MAWLANA BHASHANI SCIENCE AND TECHNOLOGY UNIVERSITY",
+            "solved": 2,
+            "penalty": 301,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 48,
+            "name": "IUT_SleepyBoyzReturns",
+            "institution": "ISLAMIC UNIVERSITY OF TECHNOLOGY",
+            "solved": 2,
+            "penalty": 303,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 49,
+            "name": "MIST_Trekkers",
+            "institution": "MILITARY INSTITUTE OF SCIENCE AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 314,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 50,
+            "name": "BUET_Chrono",
+            "institution": "BANGLADESH UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 318,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 51,
+            "name": "Leave_Us_Alone_BUBT",
+            "institution": "BANGLADESH UNIVERSITY OF BUSINESS AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 334,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 52,
+            "name": "GreenEclipse",
+            "institution": "GREEN UNIVERSITY OF BANGLADESH",
+            "solved": 2,
+            "penalty": 358,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 53,
+            "name": "UIU_Entropy",
+            "institution": "UNITED INTERNATIONAL UNIVERSITY",
+            "solved": 2,
+            "penalty": 359,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 54,
+            "name": "MBSTU_Loss_Project",
+            "institution": "MAWLANA BHASHANI SCIENCE AND TECHNOLOGY UNIVERSITY",
+            "solved": 2,
+            "penalty": 367,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 55,
+            "name": "CoU_One_Testcase_Away",
+            "institution": "COMILLA UNIVERSITY",
+            "solved": 2,
+            "penalty": 369,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 56,
+            "name": "RU_Phoenix",
+            "institution": "UNIVERSITY OF RAJSHAHI",
+            "solved": 2,
+            "penalty": 423,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 57,
+            "name": "MU_FightClub",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 2,
+            "penalty": 454,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 58,
+            "name": "IIUC_MARK_US",
+            "institution": "INTERNATIONAL ISLAMIC UNIVERSITY CHITTAGONG",
+            "solved": 2,
+            "penalty": 465,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 59,
+            "name": "Low-key-mid",
+            "institution": "CHITTAGONG UNIVERSITY OF ENGINEERING AND TECHNOLOGY",
+            "solved": 2,
+            "penalty": 476,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 60,
+            "name": "LU_Start2End",
+            "institution": "LEADING UNIVERSITY",
+            "solved": 1,
+            "penalty": 19,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 60,
+            "name": "NITER_Trionymous",
+            "institution": "NATIONAL INSTITUTE OF TEXTILE ENGINEERING AND RESEARCH (NITER)",
+            "solved": 1,
+            "penalty": 19,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 62,
+            "name": "MU_!(ZeroBallons)_:)",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 1,
+            "penalty": 20,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 62,
+            "name": "Cou_TLE_Hashira",
+            "institution": "COMILLA UNIVERSITY",
+            "solved": 1,
+            "penalty": 20,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 64,
+            "name": "Sorry__PSTU",
+            "institution": "PATUAKHALI SCIENCE AND TECHNOLOGY UNIVERSITY",
+            "solved": 1,
+            "penalty": 21,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 64,
+            "name": "SEC_Volatile_BaSS",
+            "institution": "SYLHET ENGINEERING COLLEGE",
+            "solved": 1,
+            "penalty": 21,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 66,
+            "name": "LU_EverMore",
+            "institution": "LEADING UNIVERSITY",
+            "solved": 1,
+            "penalty": 22,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 67,
+            "name": "MU_OceansThree",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 1,
+            "penalty": 25,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 68,
+            "name": "Brute_Force_Br0s",
+            "institution": "JATIYA KABI KAZI NAZRUL ISLAM UNIVERSITY",
+            "solved": 1,
+            "penalty": 27,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 68,
+            "name": "NeU_Null_Terminators",
+            "institution": "NETROKONA UNIVERSITY",
+            "solved": 1,
+            "penalty": 27,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 70,
+            "name": "LU_Submit_Panic_Repeat",
+            "institution": "LEADING UNIVERSITY",
+            "solved": 1,
+            "penalty": 32,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 71,
+            "name": "AIUB_Zero",
+            "institution": "AMERICAN INTERNATIONAL UNIVERSITY - BANGLADESH",
+            "solved": 1,
+            "penalty": 35,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 72,
+            "name": "JnU_Bug_Bish_Foron",
+            "institution": "JAGANNATH UNIVERSITY",
+            "solved": 1,
+            "penalty": 39,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 73,
+            "name": "IST_BugBlossoms",
+            "institution": "INSTITUTE OF SCIENCE AND TECHNOLOGY",
+            "solved": 1,
+            "penalty": 40,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 74,
+            "name": "DIU_DoT",
+            "institution": "DHAKA INTERNATIONAL UNIVERSITY",
+            "solved": 1,
+            "penalty": 41,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 75,
+            "name": "SEC_Soul_Reapers",
+            "institution": "SYLHET ENGINEERING COLLEGE",
+            "solved": 1,
+            "penalty": 45,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 76,
+            "name": "MU_GreenVerdict",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 1,
+            "penalty": 46,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 77,
+            "name": "NEUB_LastTry",
+            "institution": "NORTH EAST UNIVERSITY BANGLADESH",
+            "solved": 1,
+            "penalty": 47,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 78,
+            "name": "LU_Sukoon",
+            "institution": "LEADING UNIVERSITY",
+            "solved": 1,
+            "penalty": 48,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 79,
+            "name": "NEUB_Phoenix",
+            "institution": "NORTH EAST UNIVERSITY BANGLADESH",
+            "solved": 1,
+            "penalty": 50,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 80,
+            "name": "SSTU_Duckonauts",
+            "institution": "SUNAMGONJ SCIENCE AND TECHNOLOGY UNIVERSITY",
+            "solved": 1,
+            "penalty": 51,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 81,
+            "name": "SIU_Deadlock",
+            "institution": "SYLHET INTERNATIONAL UNIVERSITY",
+            "solved": 1,
+            "penalty": 54,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 82,
+            "name": "EWU_Trifolium",
+            "institution": "EAST WEST UNIVERSITY",
+            "solved": 1,
+            "penalty": 59,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 83,
+            "name": "Tri_Accepted",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 1,
+            "penalty": 61,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 84,
+            "name": "Monte_Carlo_Simulators",
+            "institution": "SHAHJALAL UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 1,
+            "penalty": 62,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 85,
+            "name": "Ilish_Overflow",
+            "institution": "CHANDPUR SCIENCE AND TECHNOLOGY UNIVERSITY",
+            "solved": 1,
+            "penalty": 63,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 86,
+            "name": "IUB_GreyCode",
+            "institution": "INDEPENDENT UNIVERSITY, BANGLADESH",
+            "solved": 1,
+            "penalty": 71,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 87,
+            "name": "RU_Nemesis",
+            "institution": "UNIVERSITY OF RAJSHAHI",
+            "solved": 1,
+            "penalty": 84,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 88,
+            "name": "DIU_JoblessByAI",
+            "institution": "DAFFODIL INTERNATIONAL UNIVERSITY",
+            "solved": 1,
+            "penalty": 98,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 89,
+            "name": "Sobar Age Bangladesh",
+            "institution": "NOAKHALI SCIENCE AND TECHNOLOGY UNIVERSITY",
+            "solved": 1,
+            "penalty": 99,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 90,
+            "name": "ULAB_SnowStorm",
+            "institution": "UNIVERSITY OF LIBERAL ARTS BANGLADESH",
+            "solved": 1,
+            "penalty": 102,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 91,
+            "name": "3_idiots",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 1,
+            "penalty": 107,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 92,
+            "name": "MU_wrong_submission",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 1,
+            "penalty": 109,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 93,
+            "name": "LU_Endgame",
+            "institution": "LEADING UNIVERSITY",
+            "solved": 1,
+            "penalty": 114,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 94,
+            "name": "SEC_Name_Pai_Nah",
+            "institution": "SYLHET ENGINEERING COLLEGE",
+            "solved": 1,
+            "penalty": 118,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 95,
+            "name": "UITS_Sacrificial_Pieces",
+            "institution": "UNIVERSITY OF INFORMATION TECHNOLOGY AND SCIENCES",
+            "solved": 1,
+            "penalty": 119,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 96,
+            "name": "TC_Paradox",
+            "institution": "TEJGAON COLLEGE",
+            "solved": 1,
+            "penalty": 123,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 97,
+            "name": "RU_Helix",
+            "institution": "UNIVERSITY OF RAJSHAHI",
+            "solved": 1,
+            "penalty": 127,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 98,
+            "name": "UITS_Team_Light_House",
+            "institution": "UNIVERSITY OF INFORMATION TECHNOLOGY AND SCIENCES",
+            "solved": 1,
+            "penalty": 132,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 99,
+            "name": "MU_return _true;",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 1,
+            "penalty": 158,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 100,
+            "name": "PUST_Theke_Bolchi",
+            "institution": "PABNA UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+            "solved": 1,
+            "penalty": 189,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 101,
+            "name": "LU_CodePhoenix",
+            "institution": "LEADING UNIVERSITY",
+            "solved": 1,
+            "penalty": 219,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 102,
+            "name": "BGC_BREAKPOINT",
+            "institution": "BGC TRUST UNIVERSITY BANGLADESH",
+            "solved": 0,
+            "penalty": 0,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 102,
+            "name": "Indentation Error",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 0,
+            "penalty": 0,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 102,
+            "name": "INFINITY_BOUNDS",
+            "institution": "R. P. SHAHA UNIVERSITY",
+            "solved": 0,
+            "penalty": 0,
+            "first_solve_count": 0
+        },
+        {
+            "rank": 102,
+            "name": "MU_NoCodeNovember",
+            "institution": "METROPOLITAN UNIVERSITY",
+            "solved": 0,
+            "penalty": 0,
+            "first_solve_count": 0
+        }
+    ],
+    "warnings": [],
+    "problems": 11
+}

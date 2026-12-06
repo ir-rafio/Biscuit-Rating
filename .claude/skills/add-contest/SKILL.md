@@ -1,6 +1,6 @@
 ---
 name: add-contest
-description: Add a finished contest's standings to the rating data. Use when the user gives saved standings HTML (Toph or BAPS) for a new contest, or asks to add/import a contest. Registers the contest, regenerates every output through the dependency graph, and resolves unknown institution names with the user's confirmation.
+description: Add a finished contest's standings to the rating data. Use when the user gives saved standings HTML (Toph, BAPS or Progsity) for a new contest, or asks to add/import a contest. Registers the contest, regenerates every output through the dependency graph, and resolves unknown institution names with the user's confirmation.
 ---
 
 # Add a contest
@@ -20,9 +20,11 @@ You need:
 - **Name**: uppercase `<HOST> <YEAR>`, for example `IUT 2026`. Look at
   `parser/input/contests.json` for the convention and make sure the name is new.
 - **Date**: the contest day, `YYYY-MM-DD`.
-- **Parser**: `TOPH` or `BAPS`. Detect it from the HTML instead of asking: Toph
-  pages mention `toph`; BAPS pages link to `bapsoj.org`
-  (`grep -ci 'toph\|bapsoj' file.html`). Ask the
+- **Parser**: `TOPH`, `BAPS` or `PROGSITY`. Detect it from the HTML instead of asking: Toph
+  pages mention `toph`; BAPS pages link to `bapsoj.org`; Progsity pages link
+  to `progsity.io` (`grep -ci 'toph\|bapsoj\|progsity' file.html`). Progsity
+  loads its standings after the page opens, so the saved file must be the
+  rendered page (pass `--standings`, as it records no source URL). Ask the
   user only if the page is ambiguous.
 - **Credit**: `1` unless the user says otherwise. ICPC regionals use
   `3`, so for an ICPC regional suggest `3` and confirm.
@@ -83,14 +85,29 @@ After applying the decisions, run `biscuit update` again, then
 `biscuit check-institutions --contest "HOST 2026"` to confirm that only the
 names the user chose to leave remain.
 
-## 5. Verify and report
+## 5. Add member rows
+
+```bash
+biscuit complete-members
+biscuit update
+```
+
+Individual ratings come from Codeforces handles in `members/data/members.csv`,
+not from the standings. This gives every new team of a known institution a row
+with empty members, for "Get listed" form responses (`biscuit import-form`) to
+fill in later. Do not fill handles in from member names on the standings. Run
+it after step 4, so teams of newly added institutions get rows too. It may also
+add rows for older teams whose institution was added since, and rewrite rows
+under canonical institution names; report those changes too.
+
+## 6. Verify and report
 
 ```bash
 python -m pytest
 biscuit update --check
 ```
 
-Report the contest that was added, the institution changes made, any names
+Report the contest that was added, the institution changes made, the member rows added, any names
 left unresolved, and the institutions whose rating moved the most (compare
 `rating_calculator/output/latest_ratings.csv` with `git diff`). Do not commit
 unless the user asks. When pushed to the default branch, CI regenerates the

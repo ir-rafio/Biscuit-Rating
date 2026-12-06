@@ -283,6 +283,22 @@
             "parsed_at": "2026-10-15T19:48:18.629942+00:00",
             "team_count": 112,
             "warning_count": 0
+        },
+        "mu-2026": {
+            "source_files": [
+                "MU26 - Page 1.html",
+                "MU26 - Page 2.html"
+            ],
+            "source_hashes": [
+                "aa79f518f7a21785e546d41529d1d6ebcbb93c614183bf895ada74983f78ebec",
+                "ed9bfd4d8413d7b7b544dd35b6082b8dfd3eec7458509bcefdfed6e351fc12ff"
+            ],
+            "parser": "PROGSITY",
+            "parser_version": 2,
+            "date": "2026-12-05",
+            "parsed_at": "2026-12-06T14:47:26.108089+00:00",
+            "team_count": 105,
+            "warning_count": 0
         }
     }
 }
