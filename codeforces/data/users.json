@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T03:17:45+00:00",
+  "fetched_at": "2026-12-06T15:03:22+00:00",
   "missing": [],
   "users": {
     "-..-": {
@@ -181,7 +181,7 @@
       "maxRating": 1255,
       "organization": "",
       "rank": "newbie",
-      "rating": 1173,
+      "rating": 1157,
       "titlePhoto": "https://userpic.codeforces.org/3546818/title/c7ca95e6930eb4f4.jpg"
     },
     "220204": {
@@ -649,7 +649,7 @@
       "maxRating": 1532,
       "organization": "CSE, University of Dhaka",
       "rank": "pupil",
-      "rating": 1266,
+      "rating": 1227,
       "titlePhoto": "https://userpic.codeforces.org/2745630/title/2a8871eb98b1fdc0.jpg"
     },
     "_emonx_": {
@@ -675,7 +675,7 @@
       "maxRating": 1399,
       "organization": "Jessore University of Science and Technology",
       "rank": "pupil",
-      "rating": 1285,
+      "rating": 1211,
       "titlePhoto": "https://userpic.codeforces.org/3615738/title/50c68059b91551a6.jpg"
     },
     "_flying_raijin_": {
@@ -909,7 +909,7 @@
       "maxRating": 1400,
       "organization": "Northern University Bangladesh",
       "rank": "pupil",
-      "rating": 1317,
+      "rating": 1303,
       "titlePhoto": "https://userpic.codeforces.org/4700060/title/feacea03ac026d27.jpg"
     },
     "_ratul_": {
@@ -961,7 +961,7 @@
       "maxRating": 1046,
       "organization": "East Delta University",
       "rank": "newbie",
-      "rating": 990,
+      "rating": 1018,
       "titlePhoto": "https://userpic.codeforces.org/4341549/title/d4db8102237a967a.jpg"
     },
     "_shehran_rahman": {
@@ -1012,8 +1012,8 @@
       "maxRank": "specialist",
       "maxRating": 1488,
       "organization": "Jahangirnagar University",
-      "rank": "specialist",
-      "rating": 1409,
+      "rank": "pupil",
+      "rating": 1385,
       "titlePhoto": "https://userpic.codeforces.org/3999736/title/eb616d127ebfa31c.jpg"
     },
     "_ssh_": {
@@ -1468,7 +1468,7 @@
       "maxRating": 1423,
       "organization": "Shahjalal  University Of Science And Technology",
       "rank": "newbie",
-      "rating": 1154,
+      "rating": 1140,
       "titlePhoto": "https://userpic.codeforces.org/3077988/title/976ba26836cdc8bd.jpg"
     },
     "abrar_mahir_esam": {
@@ -1624,7 +1624,7 @@
       "maxRating": 1129,
       "organization": "Bangladesh Open University",
       "rank": "newbie",
-      "rating": 933,
+      "rating": 942,
       "titlePhoto": "https://userpic.codeforces.org/3453982/title/2b257db62be5f919.jpg"
     },
     "acec0der": {
@@ -2388,10 +2388,10 @@
       "handle": "alif405",
       "lastName": "Alif",
       "maxRank": "pupil",
-      "maxRating": 1340,
+      "maxRating": 1343,
       "organization": "Military Institute of Science and Technology",
       "rank": "pupil",
-      "rating": 1340,
+      "rating": 1343,
       "titlePhoto": "https://userpic.codeforces.org/4874331/title/1b84bfe6718dedce.jpg"
     },
     "alif_cse_ju": {
@@ -2495,7 +2495,7 @@
       "maxRating": 1291,
       "organization": "Jamalpur Sci-Tech University",
       "rank": "pupil",
-      "rating": 1222,
+      "rating": 1229,
       "titlePhoto": "https://userpic.codeforces.org/3144750/title/deacadb3f38110f.jpg"
     },
     "alverahman": {
@@ -2650,8 +2650,8 @@
       "maxRank": "candidate master",
       "maxRating": 1957,
       "organization": "fahimcp495 Fan Club",
-      "rank": "specialist",
-      "rating": 1506,
+      "rank": "expert",
+      "rating": 1637,
       "titlePhoto": "https://userpic.codeforces.org/1378520/title/d7ee24b4b00d59da.jpg"
     },
     "amit.bhowmik": {
@@ -2677,7 +2677,7 @@
       "maxRating": 1233,
       "organization": "Northern University Bangladesh",
       "rank": "newbie",
-      "rating": 1091,
+      "rating": 1129,
       "titlePhoto": "https://userpic.codeforces.org/4659750/title/886af5d037591e96.jpg"
     },
     "ammelid": {
@@ -3196,8 +3196,8 @@
       "maxRank": "expert",
       "maxRating": 1658,
       "organization": "Shahjalal  University Of Science And Technology",
-      "rank": "expert",
-      "rating": 1629,
+      "rank": "specialist",
+      "rating": 1579,
       "titlePhoto": "https://userpic.codeforces.org/3443523/title/b9ed098559454b36.jpg"
     },
     "arko7": {
@@ -3938,7 +3938,7 @@
       "maxRating": 1314,
       "organization": "Khulna University of Engineering and Technology",
       "rank": "newbie",
-      "rating": 1180,
+      "rating": 1160,
       "titlePhoto": "https://userpic.codeforces.org/1690964/title/2eb99a2f241199c3.jpg"
     },
     "being_mysterious": {
@@ -4406,7 +4406,7 @@
       "maxRating": 1300,
       "organization": "By the end of summer",
       "rank": "pupil",
-      "rating": 1271,
+      "rating": 1283,
       "titlePhoto": "https://userpic.codeforces.org/3029658/title/f05e3a4b6e48634f.jpg"
     },
     "centurionxd": {
@@ -4509,8 +4509,8 @@
       "maxRank": "pupil",
       "maxRating": 1258,
       "organization": "Southeast University, Dhaka",
-      "rank": "pupil",
-      "rating": 1258,
+      "rank": "newbie",
+      "rating": 1194,
       "titlePhoto": "https://userpic.codeforces.org/4842527/title/38b521c93bde0bbf.jpg"
     },
     "chitosan": {
@@ -4705,7 +4705,7 @@
       "maxRating": 1732,
       "organization": "Mamnoon Siam Fan Club",
       "rank": "specialist",
-      "rating": 1474,
+      "rating": 1419,
       "titlePhoto": "https://userpic.codeforces.org/1347849/title/d616e32d040532e1.jpg"
     },
     "confidack": {
@@ -4782,8 +4782,8 @@
       "maxRank": "pupil",
       "maxRating": 1231,
       "organization": "Dhaka University of Engineering and Technology",
-      "rank": "pupil",
-      "rating": 1200,
+      "rank": "newbie",
+      "rating": 1164,
       "titlePhoto": "https://userpic.codeforces.org/4600534/title/cf33e6235d517b29.jpg"
     },
     "cpsuckz": {
@@ -4809,7 +4809,7 @@
       "maxRating": 1590,
       "organization": "Shahjalal University of Science and Technology",
       "rank": "pupil",
-      "rating": 1224,
+      "rating": 1276,
       "titlePhoto": "https://userpic.codeforces.org/1500439/title/96bb7560b361d272.jpg"
     },
     "creeping_death_": {
@@ -5120,8 +5120,8 @@
       "maxRank": "expert",
       "maxRating": 1679,
       "organization": "BUET",
-      "rank": "expert",
-      "rating": 1634,
+      "rank": "specialist",
+      "rating": 1587,
       "titlePhoto": "https://userpic.codeforces.org/3526960/title/d6234f3f2dd3084d.jpg"
     },
     "diganta": {
@@ -5198,8 +5198,8 @@
       "maxRank": "specialist",
       "maxRating": 1428,
       "organization": "Shahjalal University of Science and Technology",
-      "rank": "pupil",
-      "rating": 1225,
+      "rank": "newbie",
+      "rating": 1124,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "dipto_008": {
@@ -5729,10 +5729,10 @@
       "handle": "eushaahmed08",
       "lastName": "Ahmed",
       "maxRank": "pupil",
-      "maxRating": 1272,
+      "maxRating": 1281,
       "organization": "AUST",
       "rank": "pupil",
-      "rating": 1272,
+      "rating": 1281,
       "titlePhoto": "https://userpic.codeforces.org/2983721/title/3ee2e8fc079a9053.jpg"
     },
     "eva_004": {
@@ -6018,7 +6018,7 @@
       "maxRating": 1570,
       "organization": "BUET",
       "rank": "specialist",
-      "rating": 1537,
+      "rating": 1467,
       "titlePhoto": "https://userpic.codeforces.org/3924162/title/7eea9ad41bd899d2.jpg"
     },
     "falcon_76": {
@@ -6459,8 +6459,8 @@
       "maxRank": "specialist",
       "maxRating": 1473,
       "organization": "",
-      "rank": "pupil",
-      "rating": 1274,
+      "rank": "newbie",
+      "rating": 1167,
       "titlePhoto": "https://userpic.codeforces.org/3460046/title/a773253e16ac2524.jpg"
     },
     "fuwad": {
@@ -6607,7 +6607,7 @@
       "titlePhoto": "https://userpic.codeforces.org/1837450/title/26f061878a2d49a4.jpg"
     },
     "gononajontro_biggani": {
-      "avatar": "https://userpic.codeforces.org/4366445/avatar/9853679414ad2832.jpg",
+      "avatar": "https://userpic.codeforces.org/4366445/avatar/5dc6840e8d5fd2bd.jpg",
       "country": "Bangladesh",
       "firstName": "Tamjid",
       "handle": "Gononajontro_Biggani",
@@ -6617,7 +6617,7 @@
       "organization": "Comilla University",
       "rank": "pupil",
       "rating": 1317,
-      "titlePhoto": "https://userpic.codeforces.org/4366445/title/1291514b3137118d.jpg"
+      "titlePhoto": "https://userpic.codeforces.org/4366445/title/2d695866de0b9f95.jpg"
     },
     "goo_l": {
       "avatar": "https://userpic.codeforces.org/2678422/avatar/8fc2bc24de779c38.jpg",
@@ -6720,7 +6720,7 @@
       "maxRating": 1047,
       "organization": "Dhaka University of Engineering and Technology",
       "rank": "newbie",
-      "rating": 1027,
+      "rating": 988,
       "titlePhoto": "https://userpic.codeforces.org/3245289/title/9b62f983425fcb1b.jpg"
     },
     "h_r_k": {
@@ -7146,10 +7146,10 @@
       "handle": "IamBATMAN1313",
       "lastName": "Ahmed",
       "maxRank": "expert",
-      "maxRating": 1775,
+      "maxRating": 1783,
       "organization": "BUET",
       "rank": "expert",
-      "rating": 1775,
+      "rating": 1783,
       "titlePhoto": "https://userpic.codeforces.org/2105656/title/5225de8f79893562.jpg"
     },
     "iamjoyanta": {
@@ -7173,7 +7173,7 @@
       "lastName": null,
       "maxRank": "newbie",
       "maxRating": 1154,
-      "organization": "BAIUST",
+      "organization": "",
       "rank": "newbie",
       "rating": 1099,
       "titlePhoto": "https://userpic.codeforces.org/2993753/title/4b6d7d724b10e731.jpg"
@@ -7344,7 +7344,7 @@
       "maxRating": 1384,
       "organization": "Dhaka University of Engineering and Technology",
       "rank": "newbie",
-      "rating": 1151,
+      "rating": 1124,
       "titlePhoto": "https://userpic.codeforces.org/1089841/title/a4eec2a99ed4d54f.jpg"
     },
     "imran_islam12": {
@@ -7370,7 +7370,7 @@
       "maxRating": 1364,
       "organization": "Dhaka University of Engineering and Technology",
       "rank": "newbie",
-      "rating": 1161,
+      "rating": 1140,
       "titlePhoto": "https://userpic.codeforces.org/2978769/title/4b84862298bd755.jpg"
     },
     "imrancp496": {
@@ -7409,7 +7409,7 @@
       "maxRating": 1117,
       "organization": "Dhaka University of Engineering and Technology",
       "rank": "newbie",
-      "rating": 1072,
+      "rating": 1067,
       "titlePhoto": "https://userpic.codeforces.org/3532597/title/b751676d6dc0570c.jpg"
     },
     "infiniteeee": {
@@ -7721,7 +7721,7 @@
       "maxRating": 1866,
       "organization": "Brac University",
       "rank": "expert",
-      "rating": 1866,
+      "rating": 1781,
       "titlePhoto": "https://userpic.codeforces.org/2909913/title/22526ffb3c343fd8.jpg"
     },
     "ja_tausif": {
@@ -7916,7 +7916,7 @@
       "maxRating": 1059,
       "organization": null,
       "rank": "newbie",
-      "rating": 1059,
+      "rating": 1016,
       "titlePhoto": "https://userpic.codeforces.org/3712653/title/5d55478a9fbf8da2.jpg"
     },
     "jannatulfmim": {
@@ -8280,7 +8280,7 @@
       "maxRating": 1140,
       "organization": "",
       "rank": "newbie",
-      "rating": 1071,
+      "rating": 1033,
       "titlePhoto": "https://userpic.codeforces.org/5209399/title/671d75792f92a5dc.jpg"
     },
     "kathal404": {
@@ -8293,7 +8293,7 @@
       "maxRating": 1830,
       "organization": null,
       "rank": "expert",
-      "rating": 1715,
+      "rating": 1646,
       "titlePhoto": "https://userpic.codeforces.org/4096757/title/a53f5d83ecd55a31.jpg"
     },
     "kawsar14": {
@@ -8420,10 +8420,10 @@
       "handle": "khansiyam216",
       "lastName": null,
       "maxRank": "specialist",
-      "maxRating": 1535,
+      "maxRating": 1542,
       "organization": "KUET",
       "rank": "specialist",
-      "rating": 1535,
+      "rating": 1542,
       "titlePhoto": "https://userpic.codeforces.org/3052183/title/ced42c37b2471720.jpg"
     },
     "ki6ui_par1na": {
@@ -8683,7 +8683,7 @@
       "maxRating": 1095,
       "organization": "Islamic University,Bangladesh",
       "rank": "newbie",
-      "rating": 1059,
+      "rating": 1057,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "lauhemahfus": {
@@ -9371,8 +9371,8 @@
       "maxRank": "specialist",
       "maxRating": 1442,
       "organization": "Jessore University of Science and Technology",
-      "rank": "newbie",
-      "rating": 1161,
+      "rank": "pupil",
+      "rating": 1227,
       "titlePhoto": "https://userpic.codeforces.org/3605372/title/e32f6926c5b6b3ae.jpg"
     },
     "mashuzo": {
@@ -9411,7 +9411,7 @@
       "maxRating": 1351,
       "organization": "Khulna University",
       "rank": "newbie",
-      "rating": 1166,
+      "rating": 1077,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "master55": {
@@ -9502,7 +9502,7 @@
       "maxRating": 1014,
       "organization": null,
       "rank": "newbie",
-      "rating": 1014,
+      "rating": 989,
       "titlePhoto": "https://userpic.codeforces.org/4037678/title/d1f868c71e250a82.jpg"
     },
     "md.abdullah": {
@@ -9736,7 +9736,7 @@
       "maxRating": 1532,
       "organization": "Port City International University",
       "rank": "specialist",
-      "rating": 1494,
+      "rating": 1479,
       "titlePhoto": "https://userpic.codeforces.org/2593588/title/bfb905509155b0ec.jpg"
     },
     "mdnishad_001": {
@@ -10151,8 +10151,8 @@
       "maxRank": "specialist",
       "maxRating": 1527,
       "organization": "Dhaka City College",
-      "rank": "specialist",
-      "rating": 1453,
+      "rank": "pupil",
+      "rating": 1358,
       "titlePhoto": "https://userpic.codeforces.org/4605261/title/18173ed147ad515d.jpg"
     },
     "minhaz123": {
@@ -10256,7 +10256,7 @@
       "maxRating": 1337,
       "organization": "Bangladesh University of Business and Technology",
       "rank": "newbie",
-      "rating": 1127,
+      "rating": 1080,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "mirza_mohammad_azwad": {
@@ -10282,7 +10282,7 @@
       "maxRating": 1593,
       "organization": "Premier University Chittagong",
       "rank": "specialist",
-      "rating": 1433,
+      "rating": 1405,
       "titlePhoto": "https://userpic.codeforces.org/2674842/title/bc5601d761f80e84.jpg"
     },
     "mistouch": {
@@ -10373,7 +10373,7 @@
       "maxRating": 1521,
       "organization": "Islamic University,Bangladesh",
       "rank": "pupil",
-      "rating": 1334,
+      "rating": 1325,
       "titlePhoto": "https://userpic.codeforces.org/2724025/title/b5cf54b7308b9654.jpg"
     },
     "mmamun": {
@@ -10450,8 +10450,8 @@
       "maxRank": "pupil",
       "maxRating": 1302,
       "organization": "",
-      "rank": "pupil",
-      "rating": 1212,
+      "rank": "newbie",
+      "rating": 1169,
       "titlePhoto": "https://userpic.codeforces.org/3486193/title/2f60ad69d2477a55.jpg"
     },
     "mohimaalikhan01": {
@@ -10581,7 +10581,7 @@
       "maxRating": 1266,
       "organization": "KUET",
       "rank": "newbie",
-      "rating": 1111,
+      "rating": 1157,
       "titlePhoto": "https://userpic.codeforces.org/4031288/title/28f801ee177fe249.jpg"
     },
     "moshee_moshee": {
@@ -10724,7 +10724,7 @@
       "maxRating": 1791,
       "organization": "BUET, Dhaka",
       "rank": "expert",
-      "rating": 1732,
+      "rating": 1686,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "mtbishmam": {
@@ -10864,10 +10864,10 @@
       "handle": "MullaRohan",
       "lastName": "Mulla",
       "maxRank": "newbie",
-      "maxRating": 909,
+      "maxRating": 1110,
       "organization": "Rabindra Maitree University",
       "rank": "newbie",
-      "rating": 892,
+      "rating": 1110,
       "titlePhoto": "https://userpic.codeforces.org/3862065/title/33064bf126216957.jpg"
     },
     "multithread": {
@@ -10984,7 +10984,7 @@
       "maxRating": 1306,
       "organization": "Southeast University, Dhaka",
       "rank": "pupil",
-      "rating": 1299,
+      "rating": 1223,
       "titlePhoto": "https://userpic.codeforces.org/4826332/title/4f4dccd5e7a2502e.jpg"
     },
     "mushfiq": {
@@ -11153,7 +11153,7 @@
       "maxRating": 1572,
       "organization": "Islamic University of Technology",
       "rank": "specialist",
-      "rating": 1440,
+      "rating": 1474,
       "titlePhoto": "https://userpic.codeforces.org/651622/title/f467b3776597a5a5.jpg"
     },
     "n0mad.avn": {
@@ -11504,7 +11504,7 @@
       "maxRating": 1697,
       "organization": "BUET",
       "rank": "specialist",
-      "rating": 1498,
+      "rating": 1468,
       "titlePhoto": "https://userpic.codeforces.org/1719058/title/2b87032fe8740bdb.jpg"
     },
     "nasif273": {
@@ -11959,7 +11959,7 @@
       "maxRating": 1527,
       "organization": "Rajshahi University of Engineering and Technology",
       "rank": "newbie",
-      "rating": 1146,
+      "rating": 1119,
       "titlePhoto": "https://userpic.codeforces.org/3622951/title/4d44e1ddc4734d10.jpg"
     },
     "nirjoy_139": {
@@ -12674,7 +12674,7 @@
       "maxRating": 2136,
       "organization": "Shahjalal University of Science and Technology",
       "rank": "expert",
-      "rating": 1782,
+      "rating": 1885,
       "titlePhoto": "https://userpic.codeforces.org/3276295/title/5817355bef4b1102.jpg"
     },
     "p47h4n": {
@@ -12752,7 +12752,7 @@
       "maxRating": 1196,
       "organization": "Presidency University",
       "rank": "newbie",
-      "rating": 1171,
+      "rating": 1161,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "paradox_cstu": {
@@ -13402,7 +13402,7 @@
       "maxRating": 1297,
       "organization": null,
       "rank": "pupil",
-      "rating": 1215,
+      "rating": 1213,
       "titlePhoto": "https://userpic.codeforces.org/4182113/title/343ee60e2b1002b4.jpg"
     },
     "rafi": {
@@ -14234,7 +14234,7 @@
       "maxRating": 1351,
       "organization": "BUET",
       "rank": "pupil",
-      "rating": 1327,
+      "rating": 1275,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "remade": {
@@ -15222,7 +15222,7 @@
       "maxRating": 993,
       "organization": "East Delta University",
       "rank": "newbie",
-      "rating": 968,
+      "rating": 981,
       "titlePhoto": "https://userpic.codeforces.org/4055438/title/cec4427b1f1f1329.jpg"
     },
     "sadman_ishtiak": {
@@ -16613,7 +16613,7 @@
       "maxRating": 1415,
       "organization": "Leading University, Sylhet",
       "rank": "pupil",
-      "rating": 1275,
+      "rating": 1228,
       "titlePhoto": "https://userpic.codeforces.org/3346295/title/7e78e01d2270ec90.jpg"
     },
     "shazidmashrafi": {
@@ -17068,7 +17068,7 @@
       "maxRating": 1395,
       "organization": "BUET",
       "rank": "pupil",
-      "rating": 1395,
+      "rating": 1358,
       "titlePhoto": "https://userpic.codeforces.org/4704871/title/fa23855829b5005.jpg"
     },
     "sifat91": {
@@ -17302,7 +17302,7 @@
       "maxRating": 1698,
       "organization": "BUET",
       "rank": "expert",
-      "rating": 1673,
+      "rating": 1642,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "soumik-prime": {
@@ -17757,7 +17757,7 @@
       "maxRating": 1035,
       "organization": "Begum Rokeya University, Rangpur",
       "rank": "newbie",
-      "rating": 980,
+      "rating": 979,
       "titlePhoto": "https://userpic.codeforces.org/2708366/title/9b4e145623295421.jpg"
     },
     "summersnowflake": {
@@ -17925,8 +17925,8 @@
       "maxRank": "pupil",
       "maxRating": 1204,
       "organization": "Dept. of CSE, IUBAT",
-      "rank": "pupil",
-      "rating": 1204,
+      "rank": "newbie",
+      "rating": 1199,
       "titlePhoto": "https://userpic.codeforces.org/4405784/title/64962089233c47aa.jpg"
     },
     "t0rn4d0": {
@@ -18173,7 +18173,7 @@
       "maxRating": 1019,
       "organization": "Port City International University",
       "rank": "newbie",
-      "rating": 1019,
+      "rating": 1015,
       "titlePhoto": "https://userpic.codeforces.org/3080136/title/827b45cdfdb0fa38.jpg"
     },
     "taniaboni_02": {
@@ -18469,10 +18469,10 @@
       "handle": "Tawfiq_wahed",
       "lastName": "wahed",
       "maxRank": "pupil",
-      "maxRating": 1348,
+      "maxRating": 1350,
       "organization": "Shahjalal  University Of Science And Technology",
       "rank": "pupil",
-      "rating": 1348,
+      "rating": 1350,
       "titlePhoto": "https://userpic.codeforces.org/3529922/title/df2300329ca160dc.jpg"
     },
     "tazin.": {
@@ -18576,7 +18576,7 @@
       "maxRating": 1436,
       "organization": "",
       "rank": "pupil",
-      "rating": 1286,
+      "rating": 1357,
       "titlePhoto": "https://userpic.codeforces.org/4336930/title/94d274c399ceb4a8.jpg"
     },
     "the_boolean_nerd": {
@@ -18680,7 +18680,7 @@
       "maxRating": 1396,
       "organization": "IIT University of Dhaka",
       "rank": "pupil",
-      "rating": 1304,
+      "rating": 1244,
       "titlePhoto": "https://userpic.codeforces.org/3970064/title/8fbc50a964f2952e.jpg"
     },
     "the_rodege": {
@@ -18736,7 +18736,7 @@
       "titlePhoto": "https://userpic.codeforces.org/3057427/title/fdca1218340ff839.jpg"
     },
     "theether": {
-      "avatar": "https://userpic.codeforces.org/5601756/avatar/db0c32a8b3bbad93.jpg",
+      "avatar": "https://userpic.codeforces.org/5601756/avatar/7452f72bc9ae4006.jpg",
       "country": null,
       "firstName": "MAX_",
       "handle": "tHeEtheR",
@@ -18745,8 +18745,8 @@
       "maxRating": 980,
       "organization": "Eastern University Bangladesh",
       "rank": "newbie",
-      "rating": 869,
-      "titlePhoto": "https://userpic.codeforces.org/5601756/title/2d5cd0d198ee6cc0.jpg"
+      "rating": 883,
+      "titlePhoto": "https://userpic.codeforces.org/5601756/title/b833b3abc266dee6.jpg"
     },
     "theghostoftsushima": {
       "avatar": "https://userpic.codeforces.org/4637259/avatar/182ec9f67ebb9457.jpg",
@@ -19083,7 +19083,7 @@
       "maxRating": 1491,
       "organization": "Dhaka University of Engineering and Technology",
       "rank": "pupil",
-      "rating": 1324,
+      "rating": 1343,
       "titlePhoto": "https://userpic.codeforces.org/no-title.jpg"
     },
     "toukir_03": {
@@ -19379,10 +19379,10 @@
       "handle": "Unskilled_007",
       "lastName": null,
       "maxRank": "pupil",
-      "maxRating": 1355,
+      "maxRating": 1361,
       "organization": "",
       "rank": "pupil",
-      "rating": 1351,
+      "rating": 1361,
       "titlePhoto": "https://userpic.codeforces.org/2879346/title/af471c305c32d3e8.jpg"
     },
     "unsolvedbug_farhan": {
@@ -19434,7 +19434,7 @@
       "maxRating": 2108,
       "organization": "Gennady Korotkevich Fan-Club",
       "rank": "expert",
-      "rating": 1757,
+      "rating": 1742,
       "titlePhoto": "https://userpic.codeforces.org/1389810/title/45406e726ead8a19.jpg"
     },
     "utshab1618": {
