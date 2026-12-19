@@ -1,22 +1,22 @@
 {
   "contestant_rating": {
-    "inputs": "60a20a2884035db94c597c2235661ce7f3a3c40abe6b544aa9460f2d2f9ede7b",
-    "outputs": "1cbc0db4e25e83c58daca6d318ea11be2c6b8cbf7bd445de2cd38fea265b4849"
+    "inputs": "759c5ac4536a9991f582c5f9f39a31ffa284a358fa9a6163754cc74fe448f1f6",
+    "outputs": "1a254cdb59254dbdff256d962819c96ba720270dded27ecaa0c7b72072fc7664"
   },
   "parser": {
-    "inputs": "b5448e2c820247461c997ff5f5dcc1b08cd4d2bd2f8e1a32d4e110f9e4211c6f",
-    "outputs": "262bfca16267d7d2b15e50f604653f866ed44cad3a431d11e05c4376668dd32b"
+    "inputs": "8615336049fa26f65e1e085f646380d811f7945570a8ed21debaad70861e33d2",
+    "outputs": "41e1ab41e59ba80b73d87602654965e85bd798ad5eb80842a5db79ae18355f44"
   },
   "performance_calculator": {
-    "inputs": "7cbb820c4a0cd0f728ad27d0db62c3d88a3f252a2bca9aa7fecec457c6e6c57b",
-    "outputs": "b3a634f2d8f3736fd14608c9737d65733ea20a1f939cc90ac09650f1d0f056ef"
+    "inputs": "9ee5b6114fab7f2207cf8e75c4ebc723bb5d550d6be85a5afca3b51a59044bcb",
+    "outputs": "00100e3ed503297dd059bc026ed703d5efae1921253bebc991d679866a9fbac1"
   },
   "rating_calculator": {
-    "inputs": "4775d31fa8eba3a6eae6f6e905a73ca9cf377e528ee7acdadb67319ddde767e4",
-    "outputs": "52685321ab86802d45ff78eb5cc567fa1f4e0fb212a939781bdef143e1f1f422"
+    "inputs": "218e3f13f1a35dc50ca794f29fbedce48a1be25c34675e70516515afdd884acc",
+    "outputs": "5683e0b14ede01d0cdef803ada9d015f9ab1768ea1bf3d2005e5071da8321414"
   },
   "score_calculator": {
-    "inputs": "a6db1710570f8c2b0e8949a07b70d7d0c0d5fa05ce57628bf79452fb7b21c163",
-    "outputs": "122ccd9fffb2e01ffb62e150080a0a1e99ef5b7f599d685a934e312b54e4d84f"
+    "inputs": "7b798c8f7c4023033d6b41709b80833437d6448e4263bd8571fe33a1ab1c268a",
+    "outputs": "11ec02232ef0b3980f2205d9e2d679c5ffdb3042b72132d03f11e04e2ed5c9dc"
   }
 }

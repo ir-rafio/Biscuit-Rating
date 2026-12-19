@@ -146,6 +146,13 @@
       "parser": "PROGSITY",
       "date": "2026-12-05",
       "standings": "https://www.progsity.io/en/contests/mu-cse-fest-2026-iupc?tab=standings"
+    },
+    {
+      "name": "ICPC 2026",
+      "filenames": ["ICPC26 - Page 1.html", "ICPC26 - Page 2.html"],
+      "parser": "BAPS2",
+      "date": "2026-12-19",
+      "standings": "https://bapsoj.org/contests/icpc-onsite-2026/standings"
     }
   ]
 }

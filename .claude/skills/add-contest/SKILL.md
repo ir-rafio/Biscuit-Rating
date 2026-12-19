@@ -20,11 +20,16 @@ You need:
 - **Name**: uppercase `<HOST> <YEAR>`, for example `IUT 2026`. Look at
   `parser/input/contests.json` for the convention and make sure the name is new.
 - **Date**: the contest day, `YYYY-MM-DD`.
-- **Parser**: `TOPH`, `BAPS` or `PROGSITY`. Detect it from the HTML instead of asking: Toph
-  pages mention `toph`; BAPS pages link to `bapsoj.org`; Progsity pages link
+- **Parser**: `TOPH`, `BAPS`, `BAPS2` or `PROGSITY`. Detect it from the HTML instead of asking: Toph
+  pages mention `toph`; current BAPSOJ pages (`BAPS2`) have a `<title>` ending
+  in `· BAPSOJ` and cells styled with `--cell-ok-`; old BAPSOJ pages (`BAPS`)
+  link to `bapsoj.org` without those; Progsity pages link
   to `progsity.io` (`grep -ci 'toph\|bapsoj\|progsity' file.html`). Progsity
-  loads its standings after the page opens, so the saved file must be the
-  rendered page (pass `--standings`, as it records no source URL). Ask the
+  and current BAPSOJ load their standings after the page opens, so the saved
+  file must be the rendered page (pass `--standings`, as it records no source
+  URL). A current BAPSOJ page holding only loading rows fails to parse; render
+  it again with `google-chrome --headless=new --virtual-time-budget=30000
+  --dump-dom URL`, adding `?page=N` for each page of the board. Ask the
   user only if the page is ambiguous.
 - **Credit**: `1` unless the user says otherwise. ICPC regionals use
   `3`, so for an ICPC regional suggest `3` and confirm.

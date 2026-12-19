@@ -60,6 +60,83 @@ class BapsParser(Parser):
         )
 
 
+class Baps2Parser(Parser):
+    """The current BAPSOJ standings, a single-page app. The saved file must be
+    the rendered page, saved after the board loads: the server sends an empty
+    shell. Columns are rank, team (name over institution), solved, penalty,
+    then one per problem; each problem cell says its result in its title, such
+    as "First to solve — solved on attempt 1 at 44 min".
+
+    The board is paged, 200 teams a page. Some builds mark a page's earliest
+    solve of each problem as first, so a star counts only if no page has an
+    earlier solve of that problem."""
+
+    def parse(self, filepaths: list[Path]) -> tuple[list[Team], list[str], int]:
+        rows: list[tuple[Team, list[tuple[int, bool]]]] = []
+        warnings: list[str] = []
+        problems = 0
+        for filepath in filepaths:
+            with filepath.open(encoding="utf-8") as file:
+                soup = BeautifulSoup(file.read(), "html.parser")
+            for row_number, cells in self.rows(soup, filepath):
+                problems = max(problems, len(cells) - 4)
+                try:
+                    rows.append((self.parse_row(cells), [_baps2_solve(cell) for cell in cells[4:]]))
+                except Exception as error:
+                    warnings.append(f"{filepath.name}: row {row_number}: {type(error).__name__}: {error}")
+
+        earliest: dict[int, int] = {}
+        for _, solves in rows:
+            for problem, (minute, _) in enumerate(solves):
+                if minute >= 0:
+                    earliest[problem] = min(earliest.get(problem, minute), minute)
+        for team, solves in rows:
+            team.first_solve_count = sum(
+                1 for problem, (minute, starred) in enumerate(solves)
+                if starred and minute == earliest[problem]
+            )
+        return [team for team, _ in rows], warnings, problems
+
+    def rows(self, soup: BeautifulSoup, filepath: Path):
+        # The head row is a table of its own. The first table with a body is
+        # the board; a later one pins the signed-in reader's own row again.
+        table = next((table for table in soup.find_all("table") if table.find("tbody")), None)
+        if table is None:
+            raise ValueError(f"No standings table found in {filepath}")
+        rows = [row for row in table.find("tbody").find_all("tr") if not row.get("aria-hidden")]
+        if not rows:
+            raise ValueError(f"No standings rows in {filepath}: save the page after the board loads")
+        for row_number, row in enumerate(rows, start=1):
+            cells = row.find_all("td")
+            if len(cells) >= 4:
+                yield row_number, cells
+
+    def parse_row(self, cells: list[Tag]) -> Team:
+        name_element, institution = cells[1].find("div").find_all("div", recursive=False)[:2]
+        # A signed-in reader's row carries a "you" badge, a banned team a
+        # "banned" one; both are spans beside the name.
+        name = "".join(
+            child.get_text() for child in name_element.children
+            if not (isinstance(child, Tag) and child.name == "span")
+        ).strip()
+        return Team(
+            rank=_optional_rank(cells[0].get_text(strip=True)),
+            name=name,
+            institution=institution.get_text(strip=True).upper(),
+            solved=int(cells[2].get_text(strip=True)),
+            penalty=int(cells[3].get_text(strip=True)),
+            first_solve_count=0,
+        )
+
+
+def _baps2_solve(cell: Tag) -> tuple[int, bool]:
+    """(the minute it was solved, or -1 if unsolved; whether it is starred)."""
+    result = cell.find(attrs={"title": True})
+    title = result.get("title", "") if result else ""
+    match = re.search(r"solved on attempt \d+ at (\d+) min", title)
+    return (int(match.group(1)) if match else -1), title.startswith("First to solve")
+
+
 class TophParser(Parser):
     """Detects and parses both the older and the current Toph layouts."""
 
@@ -132,6 +209,7 @@ class ProgsityParser(Parser):
 
 PARSERS: dict[str, Parser] = {
     "BAPS": BapsParser(),
+    "BAPS2": Baps2Parser(),
     "PROGSITY": ProgsityParser(),
     "TOPH": TophParser(),
 }

@@ -299,6 +299,22 @@
             "parsed_at": "2026-12-06T14:47:26.108089+00:00",
             "team_count": 105,
             "warning_count": 0
+        },
+        "icpc-2026": {
+            "source_files": [
+                "ICPC26 - Page 1.html",
+                "ICPC26 - Page 2.html"
+            ],
+            "source_hashes": [
+                "90645eb592bb9ebf6bbc521b1e1d13c493ca4377dd5e976d37f7b556f6d4ea34",
+                "88f58cd4ec6766f738f9a1a2911c959a09e41b650631bac29a347c8a82f98971"
+            ],
+            "parser": "BAPS2",
+            "parser_version": 2,
+            "date": "2026-12-19",
+            "parsed_at": "2026-12-19T14:53:25.849184+00:00",
+            "team_count": 286,
+            "warning_count": 0
         }
     }
 }

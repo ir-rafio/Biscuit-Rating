@@ -73,7 +73,8 @@ biscuit check-institutions --contest "IUT 2026"
 ```
 
 - **`--html`:** pass every page of a multi-page standings, in order.
-- **`--parser`:** `TOPH`, `BAPS`, or `PROGSITY`.
+- **`--parser`:** `TOPH`, `BAPS` (the old BAPSOJ site), `BAPS2` (the current
+  BAPSOJ site), or `PROGSITY`.
 - **`--credit`:** weights the contest in the ratings. The default is `1`, and
   ICPC regionals use `3`, so they count three times as much.
 - **`--standings`:** the public standings page, linked from the "Get listed"
@@ -196,7 +197,20 @@ The example contest is "XYZ 2026", held on 2026-10-15.
 the page (Ctrl+S, "Webpage, HTML only" is enough) as, for example,
 `XYZ26.html`. If the standings span several pages, save each one, for example
 `XYZ26 - Page 1.html` and `XYZ26 - Page 2.html`. Note which site it is from:
-Toph (parser `TOPH`) or BAPS, `bapsoj.org` (parser `BAPS`).
+Toph (parser `TOPH`), BAPS, `bapsoj.org` (parser `BAPS2`; `BAPS` is only for
+pages saved from the old site before December 2026), or Progsity (parser
+`PROGSITY`).
+
+BAPS and Progsity build the standings after the page opens, so "HTML only"
+saves an empty page. Wait for the board to load, then save "Webpage,
+Complete", or render each page from the command line with Chrome:
+
+```bash
+google-chrome --headless=new --virtual-time-budget=30000 --dump-dom \
+  "https://bapsoj.org/contests/<contest>/standings?page=2" > "XYZ26 - Page 2.html"
+```
+
+Pass `--standings` in the next step, since such a file does not record its address.
 
 **2. Open the project environment** and start from the latest data:
 
